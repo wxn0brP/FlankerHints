@@ -1,6 +1,6 @@
 {
     "name": "@wxn0brp/flanker-hints",
-    "version": "0.1.1",
+    "version": "0.1.2",
     "main": "dist/index.js",
     "types": "dist/index.d.ts",
     "description": "Vimium-style navigation hints for Flanker UI",
