@@ -18,13 +18,13 @@
     },
     "devDependencies": {
         "@wxn0brp/biome": "*",
-        "@wxn0brp/flanker-ui": "^0.5.2",
-        "sass": "^1.102.0",
+        "@wxn0brp/flanker-ui": "^0.6.0",
+        "sass": "^1.108.2",
         "tsc-alias": "^1",
         "typescript": "^7"
     },
     "peerDependencies": {
-        "@wxn0brp/flanker-ui": "^0.5.2"
+        "@wxn0brp/flanker-ui": "^0.6.0"
     },
     "files": [
         "dist"
