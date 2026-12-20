@@ -19,7 +19,7 @@
     "devDependencies": {
         "@wxn0brp/biome": "*",
         "@wxn0brp/flanker-ui": "^0.6.0",
-        "sass": "^1.108.2",
+        "sass": "^2.0.0",
         "tsc-alias": "^1",
         "typescript": "^7"
     },
